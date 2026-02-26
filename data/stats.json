@@ -1,0 +1,138 @@
+{
+  "generated_at": "2026-02-27T06:19:00.790460",
+  "summary": {
+    "total_input_tokens": 518704490,
+    "total_output_tokens": 2205525,
+    "total_tokens": 520910015,
+    "total_requests": 43360,
+    "session_count": 9323,
+    "agent_count": 13
+  },
+  "by_agent": [
+    {
+      "name": "main",
+      "input_tokens": 230604070,
+      "output_tokens": 791517,
+      "total_tokens": 231395587,
+      "requests": 26892,
+      "sessions": 7434
+    },
+    {
+      "name": "filer",
+      "input_tokens": 89866161,
+      "output_tokens": 74213,
+      "total_tokens": 89940374,
+      "requests": 765,
+      "sessions": 1
+    },
+    {
+      "name": "webby",
+      "input_tokens": 49702993,
+      "output_tokens": 296095,
+      "total_tokens": 49999088,
+      "requests": 1939,
+      "sessions": 1
+    },
+    {
+      "name": "dev",
+      "input_tokens": 47920917,
+      "output_tokens": 242554,
+      "total_tokens": 48163471,
+      "requests": 2053,
+      "sessions": 5
+    },
+    {
+      "name": "memo",
+      "input_tokens": 47399708,
+      "output_tokens": 324723,
+      "total_tokens": 47724431,
+      "requests": 8395,
+      "sessions": 1869
+    },
+    {
+      "name": "haire",
+      "input_tokens": 19608143,
+      "output_tokens": 104449,
+      "total_tokens": 19712592,
+      "requests": 791,
+      "sessions": 5
+    },
+    {
+      "name": "hunter",
+      "input_tokens": 8132697,
+      "output_tokens": 63422,
+      "total_tokens": 8196119,
+      "requests": 532,
+      "sessions": 1
+    },
+    {
+      "name": "debugger",
+      "input_tokens": 7143994,
+      "output_tokens": 71459,
+      "total_tokens": 7215453,
+      "requests": 1092,
+      "sessions": 2
+    },
+    {
+      "name": "prad",
+      "input_tokens": 5309905,
+      "output_tokens": 74524,
+      "total_tokens": 5384429,
+      "requests": 298,
+      "sessions": 1
+    },
+    {
+      "name": "xiaohong",
+      "input_tokens": 4788084,
+      "output_tokens": 37550,
+      "total_tokens": 4825634,
+      "requests": 186,
+      "sessions": 1
+    },
+    {
+      "name": "melody",
+      "input_tokens": 4175553,
+      "output_tokens": 78409,
+      "total_tokens": 4253962,
+      "requests": 151,
+      "sessions": 1
+    },
+    {
+      "name": "anna",
+      "input_tokens": 2421054,
+      "output_tokens": 32214,
+      "total_tokens": 2453268,
+      "requests": 152,
+      "sessions": 1
+    },
+    {
+      "name": "muse",
+      "input_tokens": 1631211,
+      "output_tokens": 14396,
+      "total_tokens": 1645607,
+      "requests": 114,
+      "sessions": 1
+    }
+  ],
+  "likeai": {
+    "fetched_at": "2026-02-27T05:35:00+08:00",
+    "source": "like-ai.cc",
+    "data": {
+      "key_count": 1,
+      "valid_keys": 1,
+      "total_requests": 7382,
+      "total_tokens": "297.4M",
+      "total_tokens_raw": 297400000,
+      "keys": [
+        {
+          "name": "30022508",
+          "group": "30天无限",
+          "status": "启用",
+          "balance": "28 天",
+          "requests": 7382,
+          "tokens": "297.4M"
+        }
+      ]
+    }
+  }
+}
